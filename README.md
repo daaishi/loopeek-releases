@@ -16,26 +16,31 @@ Open a folder and see every clip at a glance — codec, resolution, fps and alph
 
 ## Free vs Pro
 
-Playback and metadata are **free forever** — no licence needed to browse and check your clips.
+HAP, ProRes and H.264 playback, metadata for every format, and the first 15 clips of a folder are **free forever** — no licence needed.
 
-**Pro** is **$19 one-time** (up to 2 devices), with a **7-day free trial**. Pro unlocks:
+From 0.9.0, **NotchLC playback is a Pro feature**. If you play NotchLC without a licence, please check this before you update.
 
-- **Conversion** — HAP ⇄ ProRes / H.264, including chunked HAP and HAP Alpha
-- **Sequence export** — PNG and OpenEXR image sequences
+**Pro** is **$39 one-time** (up to 2 devices), with a **7-day free trial**. Pro unlocks:
+
+- **NotchLC playback**
+- **Conversion** — single files or whole folders, to HAP, ProRes and H.264, including chunked HAP and HAP Alpha
+- **Image sequences** — PNG sequence playback, PNG and OpenEXR export
+- **External display output** — with an output layout editor
+- **Full folders** — more than 15 clips in the folder grid
 - **Multi-tab** — open several folders and clips side by side in tabs
 
 Get Pro or start the trial from the product page: <https://dougu.dev/loopeek.en>
 
 ## Download
 
-- **Releases (this repository):** <https://github.com/daaishi/loopeek-releases/releases>
-- **Product page:** <https://dougu.dev/loopeek.en>
+- **Product page (recommended):** <https://dougu.dev/loopeek.en>
+- **Releases (this repository, backup):** <https://github.com/daaishi/loopeek-releases/releases>
 
 This repository distributes built binaries only — it does not contain the source code.
 
 ## Platforms
 
-- **macOS** — Apple Silicon. The app is notarized by Apple, so it opens with a normal double-click after downloading.
+- **macOS** — 14.4 or later, Apple Silicon. On older versions, use 0.8.0. The app is notarized by Apple, so it opens with a normal double-click after downloading.
 - **Windows** — x64 (`.exe` NSIS installer or `.msi`). The Windows build is not code-signed, so SmartScreen may show "Windows protected your PC" — choose **More info → Run anyway** to launch it.
 
 ## FAQ & support
